@@ -380,9 +380,10 @@ asyncio.run(main())
 ⏱ Takes \~1 second (both run concurrently).
 
 ---
-## Example: Make a function `async def chef(dish, time)` that simulates cooking different dishes (use `asyncio.sleep`). Run multiple dishes at once using `asyncio.gather`.
 
-let’s solve the **chef problem** step by step, with analogy and code.
+**Example: Make a function `async def chef(dish, time)` that simulates cooking different dishes (use `asyncio.sleep`). Run multiple dishes at once using `asyncio.gather`.**
+
+Let’s solve the **chef problem** step by step, with an analogy and code.
 
 ---
 
